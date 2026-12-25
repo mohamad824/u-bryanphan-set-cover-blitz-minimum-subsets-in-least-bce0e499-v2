@@ -1,8 +1,8 @@
 # Set Cover Blitz: Minimum Subsets in Least
 
-[![make.fun](https://make.fun/badge/1.svg)](https://make.fun)
-[![make.fun](https://make.fun/badge/2.svg)](https://make.fun)
-[![make.fun](https://make.fun/badge/3.svg)](https://make.fun)
+[![make.fun](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499.svg)](https://make.fun/bounty/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499)
+[![rank](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/mohamad824/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499-v2/rank.svg)](https://make.fun/bounty/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499)
+[![reward](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/mohamad824/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499-v2/reward.svg)](https://make.fun/bounty/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499)
 
 ## Description
 
